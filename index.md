@@ -4,9 +4,13 @@ layout: homepage
 
 ## About Me
 
-**Yuan Lan 蓝缘** is currently a Researcher at Huawei Theory Lab in Hong Kong. Prior to joining Huawei in March 2023, she completed her Ph.D. in Mathematics at the Hong Kong University of Science and Technology (HKUST) under the guidance of Prof. Yang Xiang. She received her B.S. in Mathematics from Wuhan University in 2018.
+I'm **Yuan Lan 蓝缘**. I'm building infrastructure for AI-native game worlds.
 
-Dr. Lan's work lies at the intersection of mathematics, AI, and computer vision, with a particular interest in developing efficient, training-free algorithms for image generation/editing and physics-inspired computational methods. 
+My research combines mathematics, AI, and computer vision. I'm particularly interested in efficient, training-free algorithms for image generation and editing, as well as physics-inspired computational methods.
+
+From 2023 to 2026, I worked as an AI researcher at Huawei Theory Lab in Hong Kong.
+
+I received my Ph.D. in Mathematics from the Hong Kong University of Science and Technology (HKUST), where I was advised by Prof. Yang Xiang. I received my B.S. in Mathematics from Wuhan University in 2018.
 
 ## Research Interests
 
